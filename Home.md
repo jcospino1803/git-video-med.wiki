@@ -47,4 +47,9 @@ Abnormalities such us increase in blood pressure, decrease in pulse ox, abnormal
 
 
 
+https://github.com/jcospino1803/git-video-med/blob/master/video-Med%20.pdf
+
+
+
+
 
