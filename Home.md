@@ -24,6 +24,6 @@ When will it be used?
 It will be use by any patients accepted in the program, after a complete history and physical are completed. It will be use when the patient needs assistance.
 
 
-
-
 git-video-med/video-Med .pdf
+
+
