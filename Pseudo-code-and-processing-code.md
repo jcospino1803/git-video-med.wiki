@@ -18,6 +18,10 @@ If statement for colors
 If statement for counter 
 
 Processing Code 
+
+
+
+
 import processing.serial.*;
 
 Serial myPort;  // The serial port
@@ -35,7 +39,7 @@ color BLACK = color(0, 0, 0);
 
 void setup () {
 size(800, 400); // window size
- // **** List available serial ports **** //
+ //  List available serial ports  //
   String[] ports = Serial.list();
   print("No. ports = ");
   println(ports.length);
@@ -43,7 +47,7 @@ size(800, 400); // window size
     print("[" + i + "]");
   println(ports[i]);
   }
-// **** Enter selected port number here **** //
+//  Enter selected port number here  //
   String portName = Serial.list()[0];
   print("port selected = ");
   println(portName);
